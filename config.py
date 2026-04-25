@@ -5,7 +5,7 @@ from pathlib import Path
 class CFG:
     # Local path to the extracted Kaggle dataset.
     # Updated to match the actual dataset location on this machine.
-    data_root = Path(r"C:\Users\Sumeet Pathak\Desktop\mini_project")
+    data_root = Path(r"C:\Users\SHANE\OneDrive\Desktop\Mini project\brain_tumor_mri_scanmodel")
 
     # Kaggle dataset uses Training and Testing folders, not train/val/test.
     train_dir = data_root / "Training"
